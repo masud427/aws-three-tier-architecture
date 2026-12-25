@@ -1,0 +1,46 @@
+# Terraform provider and module cache
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Terraform variable files
+*.tfvars
+*.tfvars.json
+
+# Terraform plan files
+*.tfplan
+tfplan
+
+# Terraform crash logs
+crash.log
+crash.*.log
+
+# Credentials and private keys
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+.aws/
+
+# Python cache and virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Vim temporary files
+*.swp
+*.swo
+*~
+
+# Old Terraform configurations
+*.disabled
+*.manual-backup
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
